@@ -1,27 +1,15 @@
-### Hi there 👋
+## About
 
-<!--
-**marcllort/marcllort** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Platform Engineer with 7+ years across cloud infrastructure, agentic AI systems, and cost optimization. I sit at the intersection of platform engineering and applied AI, building the infrastructure that runs LLM workloads and the product-facing tooling on top of it.
 
-Here are some ideas to get you started:
+Currently at Trading Technologies (following OpenGamma's acquisition), where I lead FinOps and cost governance across a large-scale AWS organization and drive AI adoption across engineering. I'm currently running a joint PoC with AWS on Amazon Bedrock AgentCore for a multi-tenant AI assistant, and leading the org's migration from Datadog to Grafana.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I design and ship AI-native tooling end to end: MCP servers integrated with AWS Bedrock, autonomous agent pipelines that run cost analysis and operational intelligence unattended, and AI features that surface insights directly to internal users and customers. I've defined the org-wide pattern for how LLMs get integrated into our products, and authored the cost-governance guardrails framework now used as the baseline for every new AWS account.
 
-Innovative and results-driven CloudOps and DevOps Engineer with 6+ years of hands-on experience in designing, deploying, and optimizing scalable cloud-based infrastructures. 
+Platform & AI: AWS architecture, Infrastructure as Code (Terraform, Terragrunt, Pulumi), CI/CD, and a deep, hands-on AI stack: Amazon Bedrock (Claude), the Model Context Protocol, retrieval and tool-use agents, and self-hosted open-weight models on GPU infrastructure.
 
-Proficient in Infrastructure as Code (Terraform, Pulumi) and adept at leveraging AWS, Docker, Kubernetes, and CI/CD pipelines to streamline operations. Known for quickly diagnosing and resolving complex issues, driving cost optimizations, and ensuring secure, reliable deployments. 
+Product: I take AI integrations from prototype to production — chatbots and analytics assistants for customer-facing portfolio and cost data, plus full-stack side projects (Next.js, Cloudflare Workers) where I own the whole loop from infra to UI.
 
-Passionate about collaboration, continuous learning, and empowering teams through automation and robust tooling. 
+Outside of work I run a homelab of autonomous AI agents and self-hosted LLMs, and I'm continually shipping side projects to push what AI-assisted engineering can do. Passionate about using AI to multiply engineering output, for the team and the product.
 
-Developing is both my job and my hobby (I have lots of personal projects to talk about!).
-
-📫 Contact: marc.llort@outlook.com
-🧾 LinkedIn: https://www.linkedin.com/in/marcllort/
+[LinkedIn](https://www.linkedin.com/in/marcllort/)
