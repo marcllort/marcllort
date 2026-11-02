@@ -13,3 +13,11 @@ Product: I take AI integrations from prototype to production — chatbots and an
 Outside of work I run a homelab of autonomous AI agents and self-hosted LLMs, and I'm continually shipping side projects to push what AI-assisted engineering can do. Passionate about using AI to multiply engineering output, for the team and the product.
 
 [LinkedIn](https://www.linkedin.com/in/marcllort/)
+
+## Selected projects
+
+- [CanITravelTo](https://github.com/marcllort/can-i-travel-to-backend) — travel-information backend written in Go, with a [React frontend](https://github.com/marcllort/can-i-travel-to-frontend).
+- [C-- compiler](https://github.com/marcllort/c-minus-minus) — an educational compiler implemented in Java.
+- [Self-driving Arduino robot](https://github.com/marcllort/arduino-self-driving-robot) — the university competition project that won in 2019.
+
+See the individual READMEs for project scope and setup. Historical projects are preserved as learning references.
