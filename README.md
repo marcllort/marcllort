@@ -1,23 +1,24 @@
-## About
+[![I build AI platforms and control what they cost. Bars show an agent task getting dearer at each step, and how little it can cost.](banner.png)](https://marcllort.com/work/ai-cost-control/)
 
-AI Platform Engineer with 7+ years across cloud infrastructure, agentic AI systems, and cost optimization. I sit at the intersection of platform engineering and applied AI, building the infrastructure that runs LLM workloads and the product-facing tooling on top of it.
+I'm a Senior AI Platform Engineer in Barcelona. I build AI agents, the MCP tools they use and the platforms they run on, and I keep an eye on the bill.
 
-Currently at Trading Technologies (following OpenGamma's acquisition), where I lead FinOps and cost governance across a large-scale AWS organization and drive AI adoption across engineering. I'm currently running a joint PoC with AWS on Amazon Bedrock AgentCore for a multi-tenant AI assistant, and leading the org's migration from Datadog to Grafana.
+### What I work on
 
-I design and ship AI-native tooling end to end: MCP servers integrated with AWS Bedrock, autonomous agent pipelines that run cost analysis and operational intelligence unattended, and AI features that surface insights directly to internal users and customers. I've defined the org-wide pattern for how LLMs get integrated into our products, and authored the cost-governance guardrails framework now used as the baseline for every new AWS account.
+- [An AI software factory](https://marcllort.com/work/ai-software-factory/): agents write the code and a person approves it
+- [MCP servers and AI agents](https://marcllort.com/work/mcp-and-agents/)
+- [Cloud and AI cost control](https://marcllort.com/work/ai-cost-control/): the same agent task for $16.48 or $1.33
+- [Security for AI-built software](https://marcllort.com/work/ai-security/), including the open-source [Cipher Inventory](https://github.com/bresca-ai/cipher-inventory)
 
-Platform & AI: AWS architecture, Infrastructure as Code (Terraform, Terragrunt, Pulumi), CI/CD, and a deep, hands-on AI stack: Amazon Bedrock (Claude), the Model Context Protocol, retrieval and tool-use agents, and self-hosted open-weight models on GPU infrastructure.
+### Local AI, my hobby
 
-Product: I take AI integrations from prototype to production — chatbots and analytics assistants for customer-facing portfolio and cost data, plus full-stack side projects (Next.js, Cloudflare Workers) where I own the whole loop from infra to UI.
+I run models on an RTX 3090 at home and publish what I measure:
 
-Outside of work I run a homelab of autonomous AI agents and self-hosted LLMs, and I'm continually shipping side projects to push what AI-assisted engineering can do. Passionate about using AI to multiply engineering output, for the team and the product.
+- [inference-at-capacity](https://github.com/marcllort/inference-at-capacity): how many people one graphics card can serve
+- [gpu-serving-on-kubernetes](https://github.com/marcllort/gpu-serving-on-kubernetes): what users see while a model updates
+- [inference-quality-gates](https://github.com/marcllort/inference-quality-gates): when a model is safe enough to use
 
-[LinkedIn](https://www.linkedin.com/in/marcllort/)
+### After hours
 
-## Selected projects
+[Reserbee](https://reserbee.app) and the [TrailReplay](https://trailreplay.com) iPhone app, [built with a friend](https://marcllort.com/work/side-projects/).
 
-- [CanITravelTo](https://github.com/marcllort/can-i-travel-to-backend) — travel-information backend written in Go, with a [React frontend](https://github.com/marcllort/can-i-travel-to-frontend).
-- [C-- compiler](https://github.com/marcllort/c-minus-minus) — an educational compiler implemented in Java.
-- [Self-driving Arduino robot](https://github.com/marcllort/arduino-self-driving-robot) — the university competition project that won in 2019.
-
-See the individual READMEs for project scope and setup. Historical projects are preserved as learning references.
+[marcllort.com](https://marcllort.com) and [LinkedIn](https://www.linkedin.com/in/marcllort/). Older repositories here are university and learning projects.
